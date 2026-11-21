@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I'm a Master's student in Psychology at Wake Forest University, working with [Dr. Mike Furr](https://furrrm.sites.wfu.edu/).
+Hi! I'm a Master's student in Psychology at Wake Forest University, working with [Dr. Mike Furr](https://furrrm.sites.wfu.edu/).
 
 My interests are in the **psychology of human-AI interaction**. Specifically, they fall into three broad areas:
 
